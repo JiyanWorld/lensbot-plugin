@@ -1,0 +1,24 @@
+{
+  "name": "lensbot",
+  "displayName": "Lensbot",
+  "version": "1.0.0",
+  "description": "Connect Lensbot, the autonomous contact lens assistant. Check left/right lens stock, read order timelines, compare landed prices, parse prescription text for the user to confirm, and approve or defer pending reorders through Lensbot's OAuth MCP server. Not a medical device.",
+  "author": {
+    "name": "Jiyan world",
+    "email": "info@lensbot.app",
+    "url": "https://lensbot.app"
+  },
+  "homepage": "https://lensbot.app",
+  "repository": "https://github.com/JiyanWorld/lensbot-plugin",
+  "license": "MIT",
+  "keywords": [
+    "contact lenses",
+    "lensbot",
+    "inventory",
+    "reorder",
+    "prescription",
+    "netherlands",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
